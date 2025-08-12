@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Drift: Night Rivals</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        
+        <div id="ui-layer">
+            <!-- Garage Screen -->
+            <div id="garage-screen" class="screen">
+                <h1 class="title">Urban Drift</h1>
+                <p class="subtitle">Night Rivals</p>
+                <div id="car-display">
+                    <div id="player-car-garage"></div>
+                </div>
+                <button id="start-btn" class="btn">Start Race</button>
+            </div>
+            
+            <!-- Countdown Screen -->
+            <div id="countdown-screen" class="screen" style="display: none;">
+                <div id="countdown">3</div>
+            </div>
+            
+            <!-- Game UI -->
+            <div id="game-ui">
+                <div class="ui-box">
+                    <div class="ui-title">Speed</div>
+                    <div id="speed-value" class="ui-value">0 km/h</div>
+                </div>
+                <div class="ui-box">
+                    <div class="ui-title">Lap</div>
+                    <div id="lap-value" class="ui-value">1/5</div>
+                </div>
+            </div>
+            
+            <div id="position-display">1st</div>
+            
+            <div id="speed-boost-indicator">NITRO ACTIVATED!</div>
+            
+            <div id="boost-storage">
+                <div class="boost-item empty"></div>
+                <div class="boost-item empty"></div>
+                <div class="boost-item empty"></div>
+            </div>
+            
+            <div id="controls-hint">Controls: Arrow Keys to drive, SPACE to use nitro</div>
+            
+            <!-- Finish Screen -->
+            <div id="finish-screen" class="screen">
+                <h2>Race Finished</h2>
+                <div id="finish-position">1st</div>
+                <div id="results-table">
+                    <div class="result-row header">
+                        <div class="result-position">Pos</div>
+                        <div class="result-name">Driver</div>
+                        <div class="result-time">Time</div>
+                    </div>
+                    <!-- Results will be populated by JS -->
+                </div>
+                <button id="restart-btn" class="btn">Race Again</button>
+            </div>
+        </div>
+        
+        <button id="fullscreen-btn">Fullscreen</button>
+        
+        <!-- Sound controls -->
+        <div id="sound-controls">
+            <button id="mute-btn" class="sound-btn">Mute</button>
+        </div>
+        
+        <!-- Boost effect element -->
+        <div id="boost-effect" class="boost-effect"></div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
